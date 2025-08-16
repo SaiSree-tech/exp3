@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, intial-scale=1.0">
+    <title>Website Design</title>
+    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <section class="header">
+        <nav>
+            <a href="index.html"><img src="images/logo.png" width="180px" height="180px" ></a>
+            <b><p style="color:white; font-size:40px">EASY LEARN</p></b>
+            <div class="nav-links">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="">HOME</a></li>
+                    <li><a href="">ABOUT US</a></li>
+                    <li><a href="">COURSES</a></li>
+                    <li><a href="">BLOGS</a></li>
+                    <li><a href="">CONTACT US</a></li>
+                </ul>  
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+<div class="text_box">
+    <h1>WELCOME TO EASY LEARN</h1>
+    <p>In this website you can learn anything you want.You can also go through the PDF's provided.</p>
+    <a href="" class="hero-btn">Visit Us To Know More</a>
+</div>
+</section>
+<!------- Course ------>
+<section class="course">
+    <h1>Courses We Offer</h1>
+    <p>Learn Anything You Want</p>
+
+    <div class="row">
+        <div class="course-col">
+            <h3>Intermediate</h3>
+            <p>The term "inter" typically refers to intermediate education, it includes both 10th and 12th grades. especially in countries like India, the term "inter" is commonly used as an abbreviation for intermediate</p>
+        </div>
+
+        <div class="row">
+        <div class="course-col">
+            <h3>Degree</h3>
+            <p>This undergraduate, often specializing in disciplines such as computer, electrical, mechanical engineering,prepares students for the workforce by providing comprehensive knowledge and practical expertise.</p>
+        </div>
+
+        <div class="row">
+        <div class="course-col">
+            <h3>Post Graduation</h3>
+            <p>It usually focuses on specific skills and knowledge related to a particular field and does not require a research component like a master's or PhD degree. Often used to gain specialized knowledge</p>
+        </div>
+        <a href="index.html"><img src="images/6.jpeg" width="450px" height="300px" ></a>
+    </div>
+</section>
+
+<!------- campus ------->
+<section class="Learn with us">
+    <h1> Learn for your future</h1>
+    <p>You don't understand anything until you learn it more than one way.</p>
+
+    <div class="row">
+        <div class="campus-col">
+            <img src="images/4.jpg">
+            <div class="layer" >
+                <h3>EDUCATE</h3>
+
+    </div>
+
+    <div class="row">
+        <div class="campus-col">
+            <img src="images/2.jpg">
+            <div class="layer" >
+                <h3>SUCCEED</h3>
+    </div>
+    </div>
+        </div>
+</section>
+
+
+<!----JavaScript for Toggle Menu---->
+
+<script>
+    var navLinks = document.getElementById("navLinks");
+    function showMenu(){
+        navLinks.style.right = "0";
+    }
+    function hideMenu(){
+        navLinks.style.right = "-200px";
+    }
+</script>
+</body>
+</html>
